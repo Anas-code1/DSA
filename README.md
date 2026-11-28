@@ -17,7 +17,7 @@ The repository includes sorting exercises (selection, insertion, bubble, merge, 
 Use a C++ compiler such as `g++` from the repository root. For example:
 
 ```bash
-g++ -std=c++17 quickSort.cpp -o quickSort
+g++ quickSort.cpp -o quickSort
 ./quickSort
 ```
 
